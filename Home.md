@@ -1,4 +1,4 @@
-# FatalBadgers
+# strangeLighting
 
 ## Development
 * [Git Workflow](http://nvie.com/posts/a-successful-git-branching-model/)
