@@ -4,8 +4,8 @@
 * [Git Workflow](http://nvie.com/posts/a-successful-git-branching-model/)
 
 ## Information
-* [File Structure](https://github.com/FatalBadgers/FatalBadgers/wiki/Folder-and-File-Structure)
-* [Database Schema](https://github.com/FatalBadgers/FatalBadgers/wiki/Database-Schema)
+* [File Structure]()
+* [Database Schema]()
 
 ## Technologies
 * [Yeoman](http://yeoman.io/): Scaffolding to setup web app
