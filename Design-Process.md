@@ -45,3 +45,7 @@
 ### Product view
 
 ![](https://raw.githubusercontent.com/StrangeLightning/Documentation/master/wireframe/Product_view.png)
+
+### Vendor settings
+
+![](https://raw.githubusercontent.com/StrangeLightning/Documentation/master/wireframe/Vendor_settings.png)
