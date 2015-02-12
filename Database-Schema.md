@@ -2,4 +2,4 @@
 
 ![](https://raw.githubusercontent.com/StrangeLightning/Documentation/master/meetings/schemas.jpg)
 
-* TODO: Convert the image into text
+* _TODO: Convert the image into text_
