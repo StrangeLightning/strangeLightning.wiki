@@ -1,8 +1,7 @@
-# Wireframing
-
 ### Loading screen
 
 ![](https://raw.githubusercontent.com/StrangeLightning/Documentation/master/wireframe/Load_screen.png)
+
 
 ### Showroom
 
@@ -12,7 +11,8 @@
 
 ![](https://raw.githubusercontent.com/StrangeLightning/Documentation/master/wireframe/Login.png)
 
-### Login
+
+### Signup
 
 ![](https://raw.githubusercontent.com/StrangeLightning/Documentation/master/wireframe/Signup.png)
 
@@ -20,9 +20,11 @@
 
 ![](https://raw.githubusercontent.com/StrangeLightning/Documentation/master/wireframe/Product_view.png)
 
+
 ### Vendor settings
 
 ![](https://raw.githubusercontent.com/StrangeLightning/Documentation/master/wireframe/Vendor_settings.png)
+
 
 ### Shopping cart
 
