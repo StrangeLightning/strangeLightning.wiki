@@ -11,3 +11,4 @@
 - [ ] Basic search working
 - [x] Style Guide, Contributions, and Readme
 - [ ] Vendor settings and product pages
+- [ ] Stripe payments method
