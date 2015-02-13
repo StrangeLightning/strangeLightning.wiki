@@ -1,7 +1,7 @@
-### Getting Facebook user data
+### Integrating with Facebook
 
 [Facebook API](https://developers.facebook.com/docs/apps/review#instructions)
 
-### Amazon API
+### Connecting to Amazon API
 
 [Link here](http://www.amazon.com)
