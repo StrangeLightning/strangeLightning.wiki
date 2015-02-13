@@ -6,5 +6,10 @@ Get user information
 
 Per User:
 
-* `GET /api/users/:id` returns a user (PROTECTED RESOURCE).
-* `POST /api/users/:id/:data` returns a user (PROTECTED RESOURCE).
+* `GET /api/users/:userId` returns a user (PROTECTED RESOURCE).
+
+Per Vendor:
+* `POST /api/vendors/:userId/:data` returns a user (PROTECTED RESOURCE).
+
+Per Buyer:
+* `POST /api/buyers/:userId/:data` returns a user (PROTECTED RESOURCE).
