@@ -5,3 +5,4 @@
 * SphereMall
 * The Sphere
 * 3DMall
+* Sphereable
