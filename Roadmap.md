@@ -1,1 +1,4 @@
-_Here is the roadmap_
+## MVP - Prototype of marketplace
+
+[x] 
+[] Have all webpages designed and running 
