@@ -2,8 +2,6 @@
 
 ![](https://raw.githubusercontent.com/StrangeLightning/Documentation/master/designProcess/colorScheme.png)
 
-![](https://raw.githubusercontent.com/StrangeLightning/Documentation/master/designProcess/colorScheme2.png)
-
 ## Wireframes
 
 ### Loading screen
