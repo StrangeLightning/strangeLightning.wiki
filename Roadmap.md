@@ -5,7 +5,8 @@
      * 20 3D models in mesh environment
 - [X] Know where to get product images and information 
      * Get products from Amazon Product Advertising API [(Node.js API)](https://github.com/dmcquay/node-apac) 
-- [X] Name found (Sphereable)
+- [X] Name found
+     * Sphereable
 - [x] Style Guide, Contributions, and Readme
 - [x] Login and signup via Facebook working
 - [ ] Have all webpages designed and running
