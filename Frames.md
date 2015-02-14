@@ -1,3 +1,11 @@
+## Color scheme
+
+![](https://raw.githubusercontent.com/StrangeLightning/Documentation/master/designProcess/colorScheme.png)
+
+![](https://raw.githubusercontent.com/StrangeLightning/Documentation/master/designProcess/colorScheme2.png)
+
+## Wireframes
+
 ### Loading screen
 
 ![](https://raw.githubusercontent.com/StrangeLightning/Documentation/master/wireframe/Load_screen.png)
