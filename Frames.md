@@ -2,6 +2,15 @@
 
 ![](https://raw.githubusercontent.com/StrangeLightning/Documentation/master/designProcess/colorScheme.png)
 
+## HEX values
+
+From left to right:
+* #70A3C7
+* #A8DED8
+* #FFFFFF
+* #D7F5F5
+* #C6B7B2
+
 ## Wireframes
 
 ### Loading screen
