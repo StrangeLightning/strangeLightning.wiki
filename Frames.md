@@ -2,7 +2,7 @@
 
 ![](https://raw.githubusercontent.com/StrangeLightning/Documentation/master/designProcess/colorScheme.png)
 
-## HEX values
+### HEX values
 
 From left to right:
 * #70A3C7
@@ -11,6 +11,9 @@ From left to right:
 * #D7F5F5
 * #C6B7B2
 
+### Screen with colors
+
+![](https://raw.githubusercontent.com/StrangeLightning/Documentation/master/designProcess/Product_view2.png)
 ## Wireframes
 
 ### Loading screen
