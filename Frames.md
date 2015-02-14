@@ -13,7 +13,7 @@ From left to right:
 
 ### Screen with colors
 
-![](https://raw.githubusercontent.com/StrangeLightning/Documentation/master/designProcess/Product_view2.png)
+![](https://raw.githubusercontent.com/StrangeLightning/Documentation/master/wireframe/Product_view2.png)
 ## Wireframes
 
 ### Loading screen
