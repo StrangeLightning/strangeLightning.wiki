@@ -22,5 +22,8 @@
 - [ ] Have surrounding environment
 
 ### Dev ops
+- [ ] Basic search functionality
+- [ ] Ability to filter products
 
 ### Recommendation
+- [ ] First iteration of recommendation based on Facebook profiles
