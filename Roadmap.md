@@ -15,5 +15,7 @@
 ## MVP +1 - 3D scene with objects linked to Amazon products
 
 ### Three.js
-- [ ] 
-- [ ]
+- [ ] Basic lighting setup
+- [ ] Basic 3D objects
+- [ ] 3D objects to embed IDs linking to Amazon products
+- [ ] Have surrounding environment
