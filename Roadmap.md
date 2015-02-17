@@ -11,6 +11,7 @@
 - [x] Login and signup via Facebook working
 - [ ] Have all webpages designed, edited, and running
 - [x] App deployed to AWS
+- [ ] MVP sent to Facebook for Open Graph application
 
 ## MVP +1 - 3D scene with objects linked to Amazon products
 
@@ -19,3 +20,7 @@
 - [ ] Basic 3D objects
 - [ ] 3D objects to embed IDs linking to Amazon products
 - [ ] Have surrounding environment
+
+### Dev ops
+
+### Recommendation
