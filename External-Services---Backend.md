@@ -1,4 +1,4 @@
-### Integrating with Facebook
+### Requirements for integrating with Facebook
 
 [Facebook API](https://developers.facebook.com/docs/apps/review#instructions)
 
