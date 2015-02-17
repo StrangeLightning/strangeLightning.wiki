@@ -13,7 +13,7 @@
 - [x] App deployed to AWS
 - [ ] MVP sent to Facebook for Open Graph application
 
-## MVP +1 - 3D scene with objects linked to Amazon products
+## MVP+1 - 3D scene with objects linked to Amazon products
 
 ### Three.js
 - [ ] Basic lighting setup
