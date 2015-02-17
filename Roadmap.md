@@ -9,5 +9,11 @@
      * Sphereable
 - [x] Style Guide, Contributions, and Readme
 - [x] Login and signup via Facebook working
-- [ ] Have all webpages designed and running
-- [ ] App deployed to AWS
+- [ ] Have all webpages designed, edited, and running
+- [x] App deployed to AWS
+
+## MVP + 1 - 3D scene with objects linked to Amazon products
+
+### Three.js
+- [ ]
+- [ ]
