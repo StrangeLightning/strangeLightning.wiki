@@ -38,3 +38,13 @@ Per Amazon:
 "CartId" : "Cart ID - Can get from creating a fresh cart",
 "HMAC" : "Cart HMAC - Can get from creating a fresh cart"
 }`
+
+###Per Moongose###
+### Create Cart###
+ PUT /api/cart/name/:username
+###Update Cart###
+POST /api/cart/name/:username
+### Get a Cart###
+GET /api/cart/name/:username
+###Clear a Cart###
+DELETE /api/cart/name/:username
