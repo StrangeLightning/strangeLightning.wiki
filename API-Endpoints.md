@@ -25,17 +25,11 @@ Per Amazon:
 ### Modify a Cart
 * `POST /api/amazoncarts/modify` should return 200 - _Protected resource_
 * `{
-
 "id" : "Amazon ID here - Can get from catalog", 
-
 "ProductId" : "Cart item ID - Can get from creating a fresh cart"
-
 "CartId" : "Cart ID- Can get from creating a fresh cart",
-
 "HMAC" : "Cart HMAC - Can get from creating a fresh cart",
-
 "Quantity" : "Product quantity after updating (if you add 1 to a pre-existing count of 4 it should be 5)" 
-
 }`
 
 ### Clear a Cart
