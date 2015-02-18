@@ -31,6 +31,7 @@ Per Amazon:
 * `POST /api/amazoncarts/modify` should return 200 (PROTECTED RESOURCE).
 * `{
 "id" : "AMAZON ID HERE -- CAN GET FROM CATALOG", 
+"ProductId" : "CART ITEM ID -- CAN GET FROM CREATING A FRESH CART"
 "CartId" : "CART ID -- CAN GET FROM CREATING A FRESH CART",
 "HMAC" : "CART HMAC -- CAN GET FROM CREATING A FRESH CART",
 "Quantity" : "Product quantity after updating (if you ADD 1 to a pre-existing count of 4 it should be 5)" 
