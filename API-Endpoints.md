@@ -1,8 +1,8 @@
-Primary API Endpoints
-=====
+## Primary API Endpoints
 
-Get user information
----------
+
+### Get user information
+
 
 Per User:
 
