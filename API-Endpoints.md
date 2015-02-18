@@ -41,9 +41,11 @@ Per Amazon:
 
 ###Per Moongose###
 ### Create Cart###
- PUT /api/cart/name/:username
+PUT /api/cart/name/:username
+[{'name' : 'nameOfProd', 'price' : 'priceOfProd'},..]
 ###Update Cart###
 POST /api/cart/name/:username
+[{'name' : 'nameOfProd', 'price' : 'priceOfProd'},..]
 ### Get a Cart###
 GET /api/cart/name/:username
 ###Clear a Cart###
