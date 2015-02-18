@@ -2,21 +2,20 @@
 
 ### Get user information
 
-Per User:
+Per User
 
 * `GET /api/users/:userId` returns a user - _Protected resource_
 
-Per Vendor:
-* `POST /api/vendors/:userId/:data` should return 200 - _Protected resource_
-
-Per Buyer:
+Per Buyer
 * `POST /api/buyers/:userId/:data` should return 200 - _Protected resource_
 
 Per Amazon:
 
 ### Create a fresh Cart
 * `POST /api/amazoncarts/create` should return 200 - _Protected resource_
-* `{"id" : "AMAZON ID HERE -- CAN GET FROM CATALOG"}`
+* ```{
+"id" : "AMAZON ID HERE -- CAN GET FROM CATALOG"
+}```
 
 ### Get a Cart
 * `POST /api/amazoncarts/get` should return 200 - _Protected resource_
