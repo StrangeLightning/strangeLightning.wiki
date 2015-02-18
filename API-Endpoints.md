@@ -15,5 +15,16 @@ Per Buyer:
 * `POST /api/buyers/:userId/:data` should return 200 (PROTECTED RESOURCE).
 
 Per Amazon:
+
+### Create a fresh Cart
 * `POST /api/amazoncarts/create` should return 200 (PROTECTED RESOURCE).
-* `{"id": "AMAZON ID HERE -- CAN GET FROM CATALOG"}
+* `{"id" : "AMAZON ID HERE -- CAN GET FROM CATALOG"}`
+
+### Modify a Cart
+* `POST /api/amazoncarts/modify` should return 200 (PROTECTED RESOURCE).
+* `{
+"id" : "AMAZON ID HERE -- CAN GET FROM CATALOG", 
+"CartId" : "CART ID -- CAN GET FROM CREATING A FRESH CART",
+"HMAC" : "CART HMAC -- CAN GET FROM CREATING A FRESH CART",
+"Quantity" : "Product quantity after updating (if you ADD 1 to a pre-existing count of 4 it should be 5)" 
+}`
