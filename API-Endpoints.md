@@ -1,4 +1,4 @@
-``````````````````## Primary API Endpoints
+## Primary API Endpoints
 
 ### Get user information
 
