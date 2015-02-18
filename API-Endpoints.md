@@ -13,8 +13,8 @@ Per Amazon:
 
 ### Create a fresh Cart
 * `POST /api/amazoncarts/create` should return 200 - _Protected resource_
-* `{"id" : "Amazon ID here - Can get from catalog"}`
-
+* `{"id" : "Amazon ID for the catalog - Can get from catalog"}`
+   
 ### Get a Cart
 * `POST /api/amazoncarts/get` should return 200 - _Protected resource_
 * `{
