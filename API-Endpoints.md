@@ -14,7 +14,7 @@ Per Amazon:
 ### Create a fresh Cart
 * `POST /api/amazoncarts/create` should return 200 - _Protected resource_
 * `{"id" : "Amazon ID for the catalog - Can get from catalog"}`
-   Return : CartID, HMAC, (local)CartItemId
+   Returns : CartID, HMAC, (local)CartItemId
 ### Get a Cart
 * `POST /api/amazoncarts/get` should return 200 - _Protected resource_
 * `{
