@@ -8,6 +8,4 @@
 
 ![](https://raw.githubusercontent.com/StrangeLightning/Documentation/master/screenshots/sphereable_v1.0_5.png)
 
-![](https://raw.githubusercontent.com/StrangeLightning/Documentation/master/screenshots/sphereable_v1.0_6.png)
-
 ![](https://raw.githubusercontent.com/StrangeLightning/Documentation/master/screenshots/sphereable_v1.0_7.png)
