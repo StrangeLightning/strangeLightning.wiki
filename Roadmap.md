@@ -22,9 +22,16 @@
 - [ ] 3D objects to embed IDs linking to Amazon products
 - [ ] Have surrounding environment
 
-### Dev ops
-- [ ] Basic search functionality
-- [ ] Data in cloud search
+### MongoDB
+- [ ] Store from Amazon Product API to MongoDB
+- [ ] Schedule jobs to store from Amazon Product API to MongoDB
+
+### Search
+- [ ] Store from MongoDB to CloudSearch
+- [ ] Schedule jobs to store from MongoDB to CloudSearch
+
+### Recommendation
+- [ ] Query from MongoDB to 3D recommendation
 
 ### Testing
 - [ ] Tests implemented for the shopping cart 
