@@ -13,7 +13,7 @@
 - [x] App deployed to AWS
 - [x] MVP sent to Facebook for Open Graph application
 
-## MVP+1
+## MVP+1 (Monday, February 23)
 
 ### Three.js
 - [x] Basic lighting, shadow, and camera set up
@@ -29,7 +29,7 @@
 ### Testing
 - [ ] Tests implemented for the shopping cart 
 
-## MVP+2 - 3D world linked to Amazon
+## MVP+2 - 3D world linked to Amazon (Monday, March 2)
 
 - [ ] Group aim for better documentation
 
