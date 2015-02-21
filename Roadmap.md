@@ -9,21 +9,40 @@
      * Sphereable
 - [x] Style Guide, Contributions, and Readme
 - [x] Login and signup via Facebook working
-- [ ] Have all webpages designed, edited, and running
+- [x] Have all webpages designed, edited, and running
 - [x] App deployed to AWS
-- [ ] MVP sent to Facebook for Open Graph application
+- [x] MVP sent to Facebook for Open Graph application
 
 ## MVP+1 - 3D scene with objects linked to Amazon products
 
 ### Three.js
-- [ ] Basic lighting setup
-- [ ] Basic 3D objects
+- [x] Basic lighting, shadow, and camera set up
+- [x] Basic 3D objects
+- [ ] Link environment to website
 - [ ] 3D objects to embed IDs linking to Amazon products
 - [ ] Have surrounding environment
 
 ### Dev ops
 - [ ] Basic search functionality
-- [ ] Ability to filter products
+- [ ] Data in cloud search
 
-### Recommendation
-- [ ] First iteration of recommendation based on Facebook profiles
+### Testing
+- [ ] Tests implemented for the shopping cart 
+
+## MVP+2
+- [ ] Group aim for better documentation
+
+### Dev ops
+- [ ] Ability to filter products
+- [ ] Faceting (filter by price, category, or color)
+- [ ] Sorting
+- [ ] Paging
+
+### Three.js
+- [ ] On object click, open a sliding in 'div'
+- [ ] Scene populated with 3D models
+- [ ] 3D landscape with environment
+
+### Server
+- [ ] Implement a multi-user room-share with Socket.io
+- [ ] Test written
