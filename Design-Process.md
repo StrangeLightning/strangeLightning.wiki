@@ -1,16 +1,22 @@
 # 3D world
 
+### Brainstorm 
 ![](https://raw.githubusercontent.com/StrangeLightning/Documentation/master/designProcess/world/world00.jpg)
 
+### Landscape
 ![](https://raw.githubusercontent.com/StrangeLightning/Documentation/master/designProcess/world/world01.jpg)
 
+### 3D objects
 ![](https://raw.githubusercontent.com/StrangeLightning/Documentation/master/designProcess/world/world02.jpg)
 
+### Show product when 3D object is clicked
+![](https://raw.githubusercontent.com/StrangeLightning/Documentation/master/designProcess/world/world05.jpg)
+
+### 2D images in 3D layout
 ![](https://raw.githubusercontent.com/StrangeLightning/Documentation/master/designProcess/world/world03.jpg)
 
+### Flock of birds interacting with user
 ![](https://raw.githubusercontent.com/StrangeLightning/Documentation/master/designProcess/world/world04.jpg)
-
-![](https://raw.githubusercontent.com/StrangeLightning/Documentation/master/designProcess/world/world05.jpg)
 
 
 # Website
