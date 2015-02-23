@@ -18,7 +18,7 @@
 ### Three.js
 - [x] Basic lighting, shadow, and camera set up
 - [x] Basic 3D objects
-- [ ] Link environment to website
+- [x] Link environment to website
 - [x] 3D objects to embed IDs, so we can link to Amazon products later
 - [ ] Have surrounding environment
 
