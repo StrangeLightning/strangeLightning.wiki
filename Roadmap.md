@@ -30,7 +30,14 @@
 - [ ] Store from MongoDB to CloudSearch
 - [ ] Schedule jobs to store from MongoDB to CloudSearch
 
-### Data for App
+### ProductAPP
+- [ ] Setup basic cloud server for the ProductAPP
+- [ ] Integrate with the same MongoDB instance as the MainAPP
+
+### Databases
+- [ ] Research Red/Black DB's
+
+### Data
 - [ ] Poll Amazon API for popular items and store them in MongoDB
 
 ### Testing
