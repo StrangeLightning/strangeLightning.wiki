@@ -30,8 +30,8 @@
 - [ ] Store from MongoDB to CloudSearch
 - [ ] Schedule jobs to store from MongoDB to CloudSearch
 
-### Recommendation
-- [ ] Query from MongoDB to 3D recommendation
+### Data for App
+- [ ] Poll Amazon API for popular items and store them in MongoDB
 
 ### Testing
 - [ ] Tests implemented for the shopping cart 
