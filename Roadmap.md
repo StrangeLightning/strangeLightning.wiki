@@ -20,7 +20,7 @@
 - [x] Basic 3D objects
 - [x] Link environment to website
 - [x] 3D objects to embed IDs, so we can link to Amazon products later
-- [ ] Have surrounding environment
+- [x] Have surrounding environment
 
 ### MongoDB
 - [ ] Store from Amazon Product API to MongoDB
@@ -55,7 +55,7 @@
 
 ### Three.js
 - [ ] On object click, open a sliding in 'div'
-- [ ] Scene populated with 3D models
+- [x] Scene populated with 3D models
 - [ ] 3D landscape with environment
 
 ### Server
