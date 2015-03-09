@@ -42,7 +42,7 @@
 
 ## MVP+2 - 3D world linked to Amazon (Monday, March 2)
 
-- [ ] Group aim for better documentation
+- [x] Group aim for better documentation
 
 ### Dev ops
 - [x] Ability to filter products
