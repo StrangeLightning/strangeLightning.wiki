@@ -23,41 +23,34 @@
 - [x] Have surrounding environment
 
 ### MongoDB
-- [ ] Store from Amazon Product API to MongoDB
-- [ ] Schedule jobs to store from Amazon Product API to MongoDB
+- [x] Store from Amazon Product API to MongoDB
+- [x] Schedule jobs to store from Amazon Product API to MongoDB
 
 ### Search
-- [ ] Store from MongoDB to CloudSearch
-- [ ] Schedule jobs to store from MongoDB to CloudSearch
+- [x] Store from MongoDB to CloudSearch
+- [x] Schedule jobs to store from MongoDB to CloudSearch
 
 ### ProductAPP
-- [ ] Setup basic cloud server for the ProductAPP
-- [ ] Integrate with the same MongoDB instance as the MainAPP
-
-### Databases
-- [ ] Research Red/Black DB's
+- [x] Setup basic cloud server for the ProductAPP
+- [x] Integrate with the same MongoDB instance as the MainAPP
 
 ### Data
-- [ ] Poll Amazon API for popular items and store them in MongoDB
+- [x] Poll Amazon API for most related items and store them in MongoDB
 
 ### Testing
-- [ ] Tests implemented for the shopping cart 
+- [x] Tests implemented for the shopping cart 
 
 ## MVP+2 - 3D world linked to Amazon (Monday, March 2)
 
 - [ ] Group aim for better documentation
 
 ### Dev ops
-- [ ] Ability to filter products
-- [ ] Faceting (filter by price, category, or color)
-- [ ] Sorting
-- [ ] Paging
+- [x] Ability to filter products
+- [x] Faceting (filter by price, category, or color)
+- [x] Sorting
+- [x] Paging
 
 ### Three.js
-- [ ] On object click, open a sliding in 'div'
+- [x] On object click, open a sliding in 'div'
 - [x] Scene populated with 3D models
-- [ ] 3D landscape with environment
-
-### Server
-- [ ] Implement a multi-user room-share with Socket.io
-- [ ] Test written
+- [x] Water landscape with environment
